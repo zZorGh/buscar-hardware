@@ -1,0 +1,11 @@
+# Datos personales: no se suben
+references/mi-pc.md
+historial/*
+!historial/precios.example.csv
+
+# Sistema y secretos
+.env
+.env.*
+.claude/
+Thumbs.db
+.DS_Store
