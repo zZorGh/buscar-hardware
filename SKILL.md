@@ -97,7 +97,7 @@ Empieza por la recomendación en una frase. Luego:
 | Componente | Modelo y código exacto | Tienda | Precio (S/ y US$) | Stock | Enlace |
 
 Después, en este orden:
-1. **Mejor combinación** comprando en la menor cantidad de tiendas de Wilson, con
+1. **Mejor combinación** comprando en la menor cantidad de tiendas posibles, con
    total en efectivo/transferencia y con tarjeta. Si repartir la compra ahorra
    bastante, muéstralo.
 2. **Alternativa** más barata o mejor, solo si es real y en stock.

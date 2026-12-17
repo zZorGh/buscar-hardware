@@ -37,7 +37,7 @@ duplicó el término en C&C, Infotec y SercoPlus).
 
 Otras vistas fuera de los marcadores: Technology (technology.com.pe), Pegasus,
 Computer House, Mesajil, Mercado Libre Perú (marketplace: revisar vendedor y
-sobreprecio; no es "tienda formal de Wilson").
+sobreprecio; no es una tienda formal).
 
 No venden piezas: Profesional Review y Geeknetic (noticias).
 
