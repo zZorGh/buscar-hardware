@@ -1,4 +1,4 @@
-# Cómo buscar en cada tienda (observado el 2026-12-07/08)
+# Cómo buscar en cada tienda (observado el 2026-12-07/08 y validado en vivo el 2026-12-19)
 
 Las webs cambian. Si una ruta falla, usa la caja de búsqueda de la portada y
 actualiza esta tabla.
@@ -17,22 +17,22 @@ duplicó el término en C&C, Infotec y SercoPlus).
 | cyccomputer.pe | `/busqueda?controller=search&s=TERMINO` | |
 | infotec.com.pe | `/busqueda?controller=search&s=TERMINO` | El texto puede mostrar solo 1 resultado: usar captura |
 | yamoshi.com.pe | `/busqueda?controller=search&s=TERMINO` | `?s=` no filtra |
-| memorykings.pe | `/resultados/TERMINO` | Un término con espacios dio error 403: usar una palabra. Los resultados quedan debajo del banner: bajar y leer "Mostrando N productos" (el texto extraído trae solo 1) |
+| www.memorykings.pe | `/resultados/TERMINO` | Un término con espacios dio error 403: usar una palabra. Los resultados quedan debajo del banner: bajar y leer "Mostrando N productos" (el texto extraído trae solo 1) |
 | impacto.com.pe | Caja de búsqueda de la portada | `/catalogo?keyword=` da 404 o página vacía |
 | cybercatsac.com | `/buscar/TERMINO` | |
-| misigaming.com | `/search?search_text=TERMINO` | |
+| www.misigaming.com | `/search?search_text=TERMINO&limit=12&order=relevance&way=DESC` | Sin `limit`, `order` y `way` la URL directa dice "no encontramos el producto". Usar www |
 | cppstore.pe | `/?search=TERMINO` | `?s=` muestra la portada |
-| datastoregaming.com | Caja de búsqueda de la portada | Marca "Agotado" en la tarjeta |
-| cgs-computer.pe | Caja de búsqueda de la portada | Sale un aviso de boletín: cerrarlo, no suscribirse. A veces la búsqueda no se ejecuta y queda la portada: reintentar |
+| datastoregaming.com | `/tienda?search=TERMINO` | Marca "Agotado" en la tarjeta |
+| cgs-computer.pe | `/productos/?view=busq&sch=TERMINO` | Sin `view=busq` redirige al catálogo. Sale un aviso de boletín: cerrarlo con la X, no suscribirse |
 | paradagamer.com | `/products?query=TERMINO` | |
 | pcbyte.com.pe | `/?s=TERMINO&post_type=product` | |
 | keagamerstore.com | `/?s=TERMINO&post_type=product` | CyberPlaza |
 | emsolutions.com.pe | `/?s=TERMINO&post_type=product` | |
-| pcspeed.com.pe | `/?s=TERMINO&post_type=product` | Algunos CPU solo con PC completa |
+| pcspeed.com.pe | `/search?q=TERMINO` | La ruta `/?s=` no filtra: muestra siempre la misma página. Algunos CPU solo con PC completa |
 | miaugaming.com | `/?s=TERMINO&post_type=product` | |
 | compugo.pe | `/?s=TERMINO&post_type=product` | |
 | mmstoreperu.com | `/es-pe/search?q=TERMINO` | Sobre todo periféricos |
-| compuvisionhermanos.com | Periféricos y discos | No tiene categoría de placas |
+| compuvisionhermanos.com | `/shop/?q=TERMINO` | Periféricos y discos; sin categoría de placas |
 | amazonconluis.com | Subastas y PCs armadas | No se halló buscador de piezas |
 
 Otras vistas fuera de los marcadores: Technology (technology.com.pe), Pegasus,
@@ -60,3 +60,10 @@ No venden piezas: Profesional Review y Geeknetic (noticias).
 ## Nombres nuevos de SSD
 - WD_BLACK ahora se vende como SanDisk Optimus (SN850X = Optimus GX PRO 850X). Buscar con ambos nombres. 2TB sin disipador: SDSP81200TAN-000E0 (antes WDS200T2X0E).
 - PlazaVea: `plazavea.com.pe/search/?_query=TERMINO`; los SSD son de vendedor internacional (marketplace), solo referencia.
+
+## Validación en vivo (2026-12-19)
+Se probó cada tienda con la búsqueda "ssd": la página debía cargar y mostrar productos.
+- Funcionaron como estaban: Computer Shop, Compu & Vision, SercoPlus, C&C, Infotec, Yamoshi, Memory Kings (redirige a www), Impacto, Cybercat, CPP Store, Parada Gamer, PcByte, Kea Gamer, EM Solutions (carga lenta, hasta 10 s), Miau Gaming, CompuGo, MM Store.
+- Corregidos: Misi Gaming (faltaban parámetros), PC Speed (ruta distinta), DataStore, CGS y Compuvision Hermanos (ahora tienen URL directa).
+- CompuGo no tenía SSD ese día, pero su búsqueda funciona (probada con "mouse"). MM Store es sobre todo de periféricos.
+- No se verificó la exactitud de precios ni de stock de cada ficha: eso se confirma en cada compra.
